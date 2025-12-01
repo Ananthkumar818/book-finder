@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #f6f6f6; color: #222; }
+.container{ width: 900px; margin: 32px auto; background: #fff; padding: 20px; box-shadow: 0 6px 18px rgba(0,0,0,0.07); }
+form input[type=text]{ width: 70%; padding: 8px; }
+form button{ padding: 8px 12px; }
+.results{ display:flex; flex-wrap:wrap; gap:12px; }
+.book-card{ width: 220px; border:1px solid #eee; padding:8px; background:#fafafa; display:flex; gap:8px }
+.book-card img{ width: 64px; height: 96px; object-fit:cover }
+.meta h3{ font-size:14px; margin:0 }
+
+
+@media (max-width:600px){ .container{ width:95% } .book-card{ width:100% } }

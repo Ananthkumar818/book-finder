@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{{ book.title }}</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <a href="{% url 'search' %}">← Back</a>
+    <h1>{{ book.title }}</h1>
+    {% if book.cover %}
+      <img src="{{ book.cover }}" alt="cover">
+    {% endif %}
+    <p>Authors: {% for a in book.authors %}{{ a }}{% if not forloop.last %}, {% endif %}{% endfor %}</p>
+    <p>Published: {{ book.publish_date }}</p>
+    <p>Pages: {{ book.pages }}</p>
+   </div>
+</body>
+</html>
